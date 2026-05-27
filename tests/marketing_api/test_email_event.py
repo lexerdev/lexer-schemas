@@ -40,6 +40,7 @@ class TestEmailSend:
                 {
                     "link": {"email": "jane@fake.com"},
                     "action_at": "2022-04-23T14:15:22+00:00",
+                    "campaign_name": "April Campaign",
                 }
             )
 
@@ -70,6 +71,7 @@ class TestEmailOpen:
                 {
                     "link": {"email": "jane@fake.com"},
                     "action_at": "2022-04-23T14:15:22+00:00",
+                    "campaign_name": "April Campaign",
                 }
             )
 
@@ -103,6 +105,7 @@ class TestEmailClick:
                 {
                     "link": {"email": "jane@fake.com"},
                     "action_at": "2022-04-23T14:15:22+00:00",
+                    "campaign_name": "April Campaign",
                 }
             )
 

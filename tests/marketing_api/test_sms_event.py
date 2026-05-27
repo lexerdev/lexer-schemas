@@ -32,6 +32,7 @@ class TestSMSClick:
                 {
                     "link": {"email": "phephen@phephmail.com"},
                     "action_at": "2022-04-23T14:15:22+00:00",
+                    "campaign_name": "April Campaign",
                 }
             )
 
@@ -63,6 +64,7 @@ class TestSMSSend:
                 {
                     "link": {"email": "phephen@phephmail.com"},
                     "action_at": "2022-04-23T14:15:22+00:00",
+                    "campaign_name": "April Campaign",
                 }
             )
 
