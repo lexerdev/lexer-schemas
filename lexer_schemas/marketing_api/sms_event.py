@@ -43,6 +43,11 @@ CampaignField = Field(
     default=None,
 )
 
+CampaignNameField = Field(
+    description="Human-readable campaign name. Populates campaign attributes in the Hub.",
+    examples=["Black Friday Menswear Teaser Aug 2020"],
+)
+
 FromField = Field(description="Sender Details", alias="from", default=None)
 
 ToField = Field(description="Recipient Details", default=None)
@@ -56,6 +61,7 @@ class SMSSend(BaseSMSEvent):
     """
 
     campaign_id: Optional[str] = CampaignField
+    campaign_name: str = CampaignNameField
     from_: Optional[SMSRecipient] = FromField
     to: Optional[SMSRecipient] = ToField
     body: Optional[str] = Field(
@@ -73,5 +79,6 @@ class SMSClick(BaseSMSEvent):
     """
 
     campaign_id: Optional[str] = CampaignField
+    campaign_name: str = CampaignNameField
     from_: Optional[SMSRecipient] = FromField
     to: Optional[SMSRecipient] = ToField

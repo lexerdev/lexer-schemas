@@ -43,6 +43,11 @@ CampaignField = Field(
     default=None,
 )
 
+CampaignNameField = Field(
+    description="Human-readable campaign name. Populates campaign attributes in the Hub.",
+    examples=["Black Friday Menswear Teaser Aug 2020"],
+)
+
 FromField = Field(description="Sender Details", alias="from", default=None)
 
 ToField = Field(description="Recipient Details", default=None)
@@ -56,6 +61,7 @@ class EmailSend(BaseEmailEvent):
     """
 
     campaign_id: Optional[str] = CampaignField
+    campaign_name: str = CampaignNameField
     from_: Optional[EmailAddress] = FromField
     to: Optional[EmailAddress] = ToField
     subject: Optional[str] = Field(
@@ -78,6 +84,7 @@ class EmailOpen(BaseEmailEvent):
     """
 
     campaign_id: Optional[str] = CampaignField
+    campaign_name: str = CampaignNameField
     from_: Optional[EmailAddress] = FromField
     to: Optional[EmailAddress] = ToField
 
@@ -90,6 +97,7 @@ class EmailClick(BaseEmailEvent):
     """
 
     campaign_id: Optional[str] = CampaignField
+    campaign_name: str = CampaignNameField
     from_: Optional[EmailAddress] = FromField
     to: Optional[EmailAddress] = ToField
     clicked_link: Optional[ClickedLink] = None

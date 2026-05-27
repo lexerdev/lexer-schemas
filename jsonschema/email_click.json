@@ -53,6 +53,14 @@
       ],
       "type": "string"
     },
+    "campaign_name": {
+      "title": "Campaign Name",
+      "description": "Human-readable campaign name. Populates campaign attributes in the Hub.",
+      "examples": [
+        "Black Friday Menswear Teaser Aug 2020"
+      ],
+      "type": "string"
+    },
     "from": {
       "title": "From",
       "description": "Sender Details",
@@ -78,7 +86,8 @@
   "required": [
     "link",
     "action_at",
-    "email_id"
+    "email_id",
+    "campaign_name"
   ],
   "definitions": {
     "EmailLink": {
